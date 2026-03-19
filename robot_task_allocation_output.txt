@@ -1,0 +1,59 @@
+ROBOT LIST AND CAPACITIES
+
+R1 -> Capacity: 3
+R2 -> Capacity: 3
+R3 -> Capacity: 3
+R4 -> Capacity: 3
+
+TASK LIST
+T1
+T2
+T3
+T4
+
+COST/TIME MATRIX (Robot x Task)
+
+   T1 T2 T3 T4
+R1  9 2 7 8
+R2  6 4 3 7
+R3  5 8 1 8
+R4  7 6 9 4
+
+POSSIBLE ALLOCATIONS CONSIDERED
+
+R1->T1(9) | R2->T2(4) | R3->T3(1) | R4->T4(4)  Total = 18
+R1->T1(9) | R2->T2(4) | R3->T4(8) | R4->T3(9)  Total = 30
+R1->T1(9) | R2->T3(3) | R3->T2(8) | R4->T4(4)  Total = 24
+R1->T1(9) | R2->T3(3) | R3->T4(8) | R4->T2(6)  Total = 26
+R1->T1(9) | R2->T4(7) | R3->T2(8) | R4->T3(9)  Total = 33
+R1->T1(9) | R2->T4(7) | R3->T3(1) | R4->T2(6)  Total = 23
+R1->T2(2) | R2->T1(6) | R3->T3(1) | R4->T4(4)  Total = 13
+R1->T2(2) | R2->T1(6) | R3->T4(8) | R4->T3(9)  Total = 25
+R1->T2(2) | R2->T3(3) | R3->T1(5) | R4->T4(4)  Total = 14
+R1->T2(2) | R2->T3(3) | R3->T4(8) | R4->T1(7)  Total = 20
+R1->T2(2) | R2->T4(7) | R3->T1(5) | R4->T3(9)  Total = 23
+R1->T2(2) | R2->T4(7) | R3->T3(1) | R4->T1(7)  Total = 17
+R1->T3(7) | R2->T1(6) | R3->T2(8) | R4->T4(4)  Total = 25
+R1->T3(7) | R2->T1(6) | R3->T4(8) | R4->T2(6)  Total = 27
+R1->T3(7) | R2->T2(4) | R3->T1(5) | R4->T4(4)  Total = 20
+R1->T3(7) | R2->T2(4) | R3->T4(8) | R4->T1(7)  Total = 26
+R1->T3(7) | R2->T4(7) | R3->T1(5) | R4->T2(6)  Total = 25
+R1->T3(7) | R2->T4(7) | R3->T2(8) | R4->T1(7)  Total = 29
+R1->T4(8) | R2->T1(6) | R3->T2(8) | R4->T3(9)  Total = 31
+R1->T4(8) | R2->T1(6) | R3->T3(1) | R4->T2(6)  Total = 21
+R1->T4(8) | R2->T2(4) | R3->T1(5) | R4->T3(9)  Total = 26
+R1->T4(8) | R2->T2(4) | R3->T3(1) | R4->T1(7)  Total = 20
+R1->T4(8) | R2->T3(3) | R3->T1(5) | R4->T2(6)  Total = 22
+R1->T4(8) | R2->T3(3) | R3->T2(8) | R4->T1(7)  Total = 26
+
+FINAL OPTIMAL TASK ALLOCATION
+
+R1 assigned to T2 Cost = 2
+R2 assigned to T1 Cost = 6
+R3 assigned to T3 Cost = 1
+R4 assigned to T4 Cost = 4
+
+TOTAL MINIMUM COST = 13
+
+ALGORITHM: Brute Force Assignment
+TIME COMPLEXITY: O(n!)
